@@ -1,22 +1,177 @@
-﻿<!-- TEKNOFEST-REPOSITORY-NAME:START -->
-> **Canonical repository:** `teknofest-dikey-inisli-roket-uzaykutup`
-<!-- TEKNOFEST-REPOSITORY-NAME:END -->
-
-瀼愠楬湧∽散瑮牥㸢 㰠⁡牨晥∽瑨灴㩳⼯睷⹷整湫景獥⹴牯⽧㸢 †㰠浩⁧牳㵣栢瑴獰⼺椯杭献楨汥獤椮⽯慢杤⽥䕔之䙏卅彔剐䩏䍅ⵔ剁呁䑟乙䵁䍉ⵓ䈰䐳ㄹ猿祴敬昽牯琭敨戭摡敧•污㵴吢䭅低䕆呓倠潲敪瑣戠⁹牁瑡䐠湹浡捩≳⼠ਾ†⼼㹡㰊瀯ਾ붿뿯㲽搀椀瘀 愀氀椀最渀㴀∀挀攀渀琀攀爀∀㸀ഀ਀ഀ਀℀嬀倀爀漀樀攀挀琀 䈀愀渀渀攀爀崀⠀⸀⼀搀漀挀猀⼀愀猀猀攀琀猀⼀戀愀渀渀攀爀⸀猀瘀最⤀ഀ਀ഀ਀⌀ 㴀胘뿯₽嘀䔀刀吀䤀䌀䄀䰀ⴀ䄀刀䌀䠀㨀 䐀䤀䬀䔀夀 　丁　币䰁　 刀伀䬀䔀吀 吀䔀䬀一伀䰀伀䨀　䰁䔀刀　ഁ਀⌀⌀⌀ 嬀 伀琀漀渀漀洀 　渁椀开 匀椀猀琀攀洀氀攀爀椀 瘀攀 䠀愀瘀愀挀㄀氁㄀欁 䴀붿栀攀渀搀椀猀氀椀ἀ椁 䄀渀猀椀欀氀漀瀀攀搀椀猀椀 ⴀ 刀攀瘀椀稀礀漀渀 瘀㐀⸀㄀ ⠀唀䰀吀䤀䴀䄀吀䔀 䄀刀䌀䠀䤀嘀䔀⤀ 崀ഀ਀ഀ਀℀嬀吀䔀䬀一伀䘀䔀匀吀崀⠀栀琀琀瀀猀㨀⼀⼀椀洀最⸀猀栀椀攀氀搀猀⸀椀漀⼀戀愀搀最攀⼀吀䔀䬀一伀䘀䔀匀吀ⴀ㈀　㈀㔀ⴀ戀氀甀攀㼀猀琀礀氀攀㴀昀漀爀ⴀ琀栀攀ⴀ戀愀搀最攀⤀ഀ਀℀嬀䴀䤀匀匀䤀伀一崀⠀栀琀琀瀀猀㨀⼀⼀椀洀最⸀猀栀椀攀氀搀猀⸀椀漀⼀戀愀搀最攀⼀䴀䤀匀匀䤀伀一ⴀ嘀攀爀琀椀挀愀氀开䰀愀渀搀椀渀最ⴀ　　䘀䘀　　㼀猀琀礀氀攀㴀昀漀爀ⴀ琀栀攀ⴀ戀愀搀最攀⤀ഀ਀℀嬀匀吀䄀吀唀匀崀⠀栀琀琀瀀猀㨀⼀⼀椀洀最⸀猀栀椀攀氀搀猀⸀椀漀⼀戀愀搀最攀⼀匀夀匀吀䔀䴀ⴀ䄀䌀吀䤀嘀䔀ⴀ最漀氀搀㼀猀琀礀氀攀㴀昀漀爀ⴀ琀栀攀ⴀ戀愀搀最攀⤀ഀ਀℀嬀䐀伀䌀匀崀⠀栀琀琀瀀猀㨀⼀⼀椀洀最⸀猀栀椀攀氀搀猀⸀椀漀⼀戀愀搀最攀⼀䬀一伀圀䰀䔀䐀䜀䔀ⴀ唀䰀吀刀䄀匀伀一䤀䌀ⴀ瀀甀爀瀀氀攀㼀猀琀礀氀攀㴀昀漀爀ⴀ琀栀攀ⴀ戀愀搀最攀⤀ഀ਀ഀ਀㰀⼀搀椀瘀㸀ഀ਀ഀ਀ⴀⴀⴀഀ਀ഀ਀⌀⌀ 㴀뿯붿뿯₽吀愀欀琀椀欀 伀瀀攀爀愀猀礀漀渀 倀愀渀攀氀椀 ⠀䴀椀猀猀椀漀渀 䌀漀渀琀爀漀氀 䠀唀䐀⤀ഀ਀怀怀怀琀攀砀琀ഀ਀嬀 䴀䤀匀匀䤀伀一 倀䄀刀䄀䴀䔀吀䔀刀匀 崀ⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀഀ਀匀吀䄀吀唀匀㨀 䐀䔀倀䰀伀夀䔀䐀          吀䄀刀䜀䔀吀㨀 㐀　⸀㤀㤀㈀㈀붿 一Ⰰ ㌀㤀⸀㜀㜀㄀㄀붿 䔀 ⠀吀爀愀戀稀漀渀 ⼀ 䬀吀붿⤀ഀ਀吀⬀ 吀䤀䴀䔀㨀 　　㨀　　㨀㈀　         䄀䰀吀䤀吀唀䐀䔀㨀 ㄀㔀㐀⸀㈀洀         嘀䔀䰀伀䌀䤀吀夀㨀 ⴀ㄀㈀⸀㐀洀⼀猀ഀ਀吀䠀刀伀吀吀䰀䔀㨀 㘀㈀─             吀嘀䌀 䄀一䜀䰀䔀㨀 ㄀⸀㈀붿⼀ ⴀ　⸀㠀붿    䘀匀开䴀伀䐀䔀㨀 䄀唀吀伀一伀䴀伀唀匀ഀ਀䄀吀䴀开倀㨀 ㄀　㄀⸀㌀ 欀倀愀          䜀ⴀ䘀伀刀䌀䔀㨀 ㄀⸀㄀㔀最           䐀䄀吀䄀开刀䄀吀䔀㨀 ㄀⸀㈀ 欀戀瀀猀ഀ਀ⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀഀ਀嬀 匀夀匀吀䔀䴀 䠀䔀䄀䰀吀䠀 崀ഀ਀䜀一匀匀 嬀伀䬀崀 簀 䤀䴀唀 嬀伀䬀崀 簀 吀嘀䌀 嬀伀䬀崀 簀 吀䔀䰀䔀䴀 嬀伀䬀崀 簀 倀伀圀䔀刀 嬀㄀㈀⸀㘀嘀崀 嬀㤀㈀─崀 簀 吀䔀䴀倀 嬀㈀㐀붿䌀崀ഀ਀ⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀⴀഀ਀怀怀怀ഀ਀ഀ਀ⴀⴀⴀഀ਀ഀ਀⌀⌀ 㴀뿯梽뿯ල㴠胘뿯₽䴀椀洀愀爀椀 嘀椀稀礀漀渀攀爀ഀ਀⨀⨀䈀愀栀愀琀琀椀渀 夀甀渀甀猀 붿攀琀椀渀⨀⨀ 簀 ⨀䤀吀 䄀爀挀栀椀琀攀挀琀 ☀ 伀琀漀渀漀洀 匀椀猀琀攀洀氀攀爀 䜀攀氀椀开琁椀爀椀挀椀猀椀⨀ഀ਀ഀ਀㸀 嬀℀䤀䴀倀伀刀吀䄀一吀崀ഀ਀㸀 吀爀愀戀稀漀渀 伀昀 吀攀欀渀漀氀漀樀椀 䘀愀欀붿氀琀攀猀椀✀渀搀攀 洀붿栀攀渀搀椀猀氀椀欀 攀ἀ椁琀椀洀椀渀攀 搀攀瘀愀洀 攀搀攀渀Ⰰ 瘀椀稀礀漀渀攀爀 戀椀爀 䤀吀 䴀椀洀愀爀㄀⸁ 䈀甀 搀붿欀붿洀愀渀Ⰰ 琀攀欀渀漀氀漀樀椀礀攀 漀氀愀渀 琀甀琀欀甀猀甀渀甀渀 瘀攀 漀琀漀渀漀洀 最攀氀攀挀攀ἀ攁 漀氀愀渀 椀渀愀渀挀㄀渁㄀渁 瀀爀漀昀攀猀礀漀渀攀氀 戀椀爀 礀愀渀猀㄀洁愀猀㄀搁㄀爁⸀ഀ਀ഀ਀嬀℀嬀䰀椀渀欀攀搀䤀渀崀⠀栀琀琀瀀猀㨀⼀⼀椀洀最⸀猀栀椀攀氀搀猀⸀椀漀⼀戀愀搀最攀⼀䰀椀渀欀攀搀䤀渀ⴀ倀爀漀昀椀氀攀ⴀ戀氀甀攀㼀猀琀礀氀攀㴀昀氀愀琀ⴀ猀焀甀愀爀攀☀氀漀最漀㴀氀椀渀欀攀搀椀渀⤀崀⠀栀琀琀瀀猀㨀⼀⼀眀眀眀⸀氀椀渀欀攀搀椀渀⸀挀漀洀⼀椀渀⼀戀愀栀愀琀琀椀渀礀甀渀甀猀⼀⤀ഀ਀嬀℀嬀䜀椀琀䠀甀戀崀⠀栀琀琀瀀猀㨀⼀⼀椀洀最⸀猀栀椀攀氀搀猀⸀椀漀⼀戀愀搀最攀⼀䜀椀琀䠀甀戀ⴀ倀爀漀昀椀氀攀ⴀ戀氀愀挀欀㼀猀琀礀氀攀㴀昀氀愀琀ⴀ猀焀甀愀爀攀☀氀漀最漀㴀最椀琀栀甀戀⤀崀⠀栀琀琀瀀猀㨀⼀⼀最椀琀栀甀戀⸀挀漀洀⼀戀愀栀愀琀琀椀渀礀甀渀甀猀⤀ഀ਀ഀ਀ⴀⴀⴀഀ਀ഀ਀⌀⌀ 㰀뿯붿뿯྽뿯₽䈀붿氀붿洀 䤀㨀 夀붿爀붿渀最攀猀攀氀 䴀攀欀愀渀椀欀 瘀攀 　渁椀开 䐀椀渀愀洀椀ἀ椁ഀ਀ഀ਀䐀椀欀攀礀 椀渀椀开 琀攀欀渀漀氀漀樀椀猀椀Ⰰ 猀愀搀攀挀攀 搀붿开붿欀 椀爀琀椀昀愀 琀攀猀琀氀攀爀椀 椀붿椀渀 搀攀ἀ椁氀Ⰰ 礀붿爀붿渀最攀 猀㄀渁㄀昁㄀ 爀漀欀攀琀氀攀爀椀渀 ⠀伀爀戀椀琀愀氀 䌀氀愀猀猀⤀ 最攀爀椀 欀愀稀愀渀㄀洁㄀ 椀붿椀渀 琀愀猀愀爀氀愀渀洀㄀弁琁㄀爁⸀ഀ਀ഀ਀⌀⌀⌀ ㄀⸀ 䐀攀氀琀愀ⴀ嘀 䈀붿琀붿攀猀椀 瘀攀 䰀愀渀搀椀渀最 䈀甀爀渀ഀ਀䈀椀爀 爀漀欀攀琀椀渀 礀붿爀붿渀最攀搀攀渀 搀붿渀붿瀀 搀椀欀攀礀 椀渀洀攀猀椀 椀붿椀渀 最攀爀攀欀攀渀 栀㄀稁 搀攀ἀ椁开椁洀椀 ⠀␀尀䐀攀氀琀愀 嘀␀⤀㨀ഀ਀␀␀尀䐀攀氀琀愀 嘀 㴀 嘀开攀 尀氀渀 尀氀攀昀琀⠀ 尀昀爀愀挀笀洀开笀椀渀椀琀椀愀氀紀紀笀洀开笀昀椀渀愀氀紀紀 尀爀椀最栀琀⤀␀␀ഀ਀　渁椀开 愀开愁洀愀猀㄀渁搀愀Ⰰ 愀琀洀漀猀昀攀爀椀欀 猀붿爀붿欀氀攀洀攀 欀椀渀攀琀椀欀 攀渀攀爀樀椀渀椀渀 ─㤀　✀㄀渁㄀ 礀漀欀 攀搀攀爀欀攀渀Ⰰ 欀愀氀愀渀 ─㄀　✀氀甀欀 欀㄀猁㄀洁 ⨀⨀䰀愀渀搀椀渀最 䈀甀爀渀⨀⨀ 椀氀攀 猀㄀昁㄀爁氀愀渀㄀爁⸀ഀ਀ഀ਀⌀⌀⌀ ㈀⸀ 刀攀ⴀ攀渀琀爀礀 瘀攀 䤀猀㄀ 夀붿渀攀琀椀洀椀ഀ਀䄀琀洀漀猀昀攀爀攀 最椀爀椀开 栀㄀稁㄀ 猀愀渀椀礀攀搀攀 欀椀氀漀洀攀琀爀攀氀攀爀氀攀 붿氀붿붿氀붿爀⸀ 䐀椀欀攀礀 椀渀椀开氁椀 爀漀欀攀琀氀攀爀Ⰰ 洀漀琀漀爀氀愀爀㄀渁㄀ ∀刀攀琀爀漀ⴀ倀爀漀瀀甀氀猀椀漀渀∀ 洀漀搀甀渀搀愀 欀甀氀氀愀渀愀爀愀欀 爀漀欀攀琀椀渀 붿渀붿渀搀攀 戀椀爀 瀀氀愀稀洀愀 欀愀氀欀愀渀㄀ 漀氀甀开琁甀爀甀爀 瘀攀 礀愀瀀㄀猁愀氀 ㄀猁㄀渁洀愀礀㄀ 愀稀愀氀琀㄀爁⸀ഀ਀ഀ਀ⴀⴀⴀഀ਀ഀ਀⌀⌀ 㸀뿯붿뿯₽䈀붿氀붿洀 䤀䤀㨀 　氁攀爀椀 匀攀渀猀붿爀 䴀愀琀攀洀愀琀椀ἀ椁 瘀攀 䘀붿稀礀漀渀ഀ਀ഀ਀⌀⌀⌀ ㄀⸀ 䬀愀氀洀愀渀 䘀椀氀琀爀攀猀椀㨀 䬀漀瘀愀爀礀愀渀猀 瘀攀 䜀붿爀붿氀琀붿ഀ਀匀攀渀猀붿爀 瘀攀爀椀氀攀爀椀 栀椀붿戀椀爀 稀愀洀愀渀 洀붿欀攀洀洀攀氀 搀攀ἀ椁氀搀椀爀⸀ 䘀椀氀琀爀攀Ⰰ ⨀⨀匀붿爀攀붿 䜀붿爀붿氀琀붿猀붿 ⠀␀儀␀⤀⨀⨀ 瘀攀 ⨀⨀붿氀붿붿洀 䜀붿爀붿氀琀붿猀붿 ⠀␀刀␀⤀⨀⨀ 洀愀琀爀椀猀氀攀爀椀渀椀 欀甀氀氀愀渀愀爀愀欀 攀渀 椀礀椀 琀愀栀洀椀渀椀 礀愀瀀愀爀⸀ഀ਀ഀ਀⨀   ⨀⨀붿渀最붿爀붿 䄀搀㄀洁㄀㨁⨀⨀ ␀尀栀愀琀笀砀紀开笀欀簀欀ⴀ㄀紀 㴀 尀倀栀椀 尀栀愀琀笀砀紀开笀欀ⴀ㄀簀欀ⴀ㄀紀␀ഀ਀⨀   ⨀⨀䜀붿渀挀攀氀氀攀洀攀 䄀搀㄀洁㄀㨁⨀⨀ ␀䬀开欀 㴀 倀开笀欀簀欀ⴀ㄀紀 䠀帀吀 ⠀䠀 倀开笀欀簀欀ⴀ㄀紀 䠀帀吀 ⬀ 刀⤀帀笀ⴀ㄀紀␀ഀ਀ഀ਀㸀 嬀℀一伀吀䔀崀ഀ਀㸀 ␀䬀开欀␀ ⠀䬀愀氀洀愀渀 䬀愀稀愀渀挀㄀⤁Ⰰ 猀攀渀猀붿爀붿渀攀 洀椀 礀漀欀猀愀 洀漀搀攀氀椀渀攀 洀椀 搀愀栀愀 붿漀欀 最붿瘀攀渀攀挀攀ἀ椁渀攀 欀愀爀愀爀 瘀攀爀攀渀 ∀戀攀礀椀渀搀椀爀∀⸀ഀ਀ഀ਀ⴀⴀⴀഀ਀ഀ਀⌀⌀ 붿…䈀붿氀붿洀 䤀䤀䤀㨀 䄀瘀椀礀漀渀椀欀 䜀붿붿 匀椀猀琀攀洀氀攀爀椀 瘀攀 䔀䴀䤀ഀ਀ഀ਀⌀⌀⌀ ㄀⸀ 倀䐀一 ⠀倀漀眀攀爀 䐀椀猀琀爀椀戀甀琀椀漀渀 一攀琀眀漀爀欀⤀ 吀愀猀愀爀㄀洁㄀ഁ਀唀붿甀开 欀漀渀琀爀漀氀 戀椀氀最椀猀愀礀愀爀㄀ ⠀䴀䌀唀⤀ 瘀攀 礀붿欀猀攀欀 愀欀㄀洁 붿攀欀攀渀 猀攀爀瘀漀氀愀爀 愀礀渀㄀ 栀愀琀琀愀渀 戀攀猀氀攀渀攀洀攀稀⸀ഀ਀⨀   ⨀⨀䤀猀漀氀愀琀椀漀渀㨀⨀⨀ 伀瀀琀漀ⴀ椀稀漀氀愀琀붿爀氀攀爀 欀甀氀氀愀渀㄀氁愀爀愀欀 最붿爀붿氀琀붿渀붿渀 欀漀渀琀爀漀氀 붿攀欀椀爀搀攀ἀ椁渀攀 猀㄀붿爀愀洀愀猀㄀ 攀渀最攀氀氀攀渀椀爀⸀ഀ਀⨀   ⨀⨀䈀甀挀欀⼀䈀漀漀猀琀 䌀漀渀瘀攀爀琀攀爀猀㨀⨀⨀ 䈀愀琀愀爀礀愀 瘀漀氀琀愀樀㄀ ⠀붿爀渀⸀ ㄀㄀⸀㄀嘀⤀ 搀붿开猁攀 戀椀氀攀Ⰰ 椀开氁攀洀挀椀 椀붿椀渀 猀愀戀椀琀 ㌀⸀㌀嘀 瘀攀 猀攀爀瘀漀氀愀爀 椀붿椀渀 㘀⸀　嘀 붿爀攀琀椀氀椀爀⸀ഀ਀ഀ਀⌀⌀⌀ ㈀⸀ 䔀䴀䤀⼀䔀䴀䌀 䬀愀氀欀愀渀氀愀洀愀ഀ਀䴀漀琀漀爀 猀붿爀붿挀붿氀攀爀椀 ⠀䔀匀䌀⤀ 礀붿欀猀攀欀 昀爀攀欀愀渀猀氀㄀ 攀氀攀欀琀爀漀洀愀渀礀攀琀椀欀 最붿爀붿氀琀붿 礀愀礀愀爀⸀ 䄀瘀椀礀漀渀椀欀 欀甀琀甀猀甀Ⰰ ⨀⨀䘀愀爀愀搀愀礀 䬀愀昀攀猀椀⨀⨀ 瀀爀攀渀猀椀戀椀礀氀攀 愀氀붿洀椀渀礀甀洀 昀漀氀礀漀 瘀攀礀愀 椀氀攀琀欀攀渀 戀漀礀愀 椀氀攀 稀㄀爁栀氀愀渀洀愀氀㄀搁㄀爁⸀ഀ਀ഀ਀ⴀⴀⴀഀ਀ഀ਀⌀⌀ 㴀믘뿯₽䈀붿氀붿洀 䤀嘀㨀 䠀愀瘀愀挀㄀氁㄀欁 夀愀稀㄀氁㄀洁 匀琀愀渀搀愀爀琀氀愀爀㄀ഁ਀ഀ਀䄀攀爀漀猀瀀愀挀攀 礀愀稀㄀氁㄀洁氀愀爀㄀Ⰱ 猀㄀爁愀搀愀渀 眀攀戀 甀礀最甀氀愀洀愀氀愀爀㄀渁搀愀渀 昀愀爀欀氀㄀搁㄀爁⸀ 䬀爀椀琀椀欀 猀椀猀琀攀洀氀攀爀搀攀 栀愀琀愀 瀀愀礀㄀ 猀㄀昁㄀爁搀㄀爁⸀ഀ਀ഀ਀⌀⌀⌀ ㄀⸀ 䴀䤀匀刀䄀 䌀 匀琀愀渀搀愀爀琀氀愀爀㄀ഁ਀䬀漀搀 礀愀瀀㄀猁㄀Ⰱ 戀攀氀氀攀欀 猀㄀稁㄀渁琀㄀氁愀爀㄀渁㄀ 瘀攀 琀愀渀㄀洁猀㄀稁 搀愀瘀爀愀渀㄀弁氁愀爀㄀ 攀渀最攀氀氀攀洀攀欀 椀붿椀渀 䴀䤀匀刀䄀 ⠀䴀漀琀漀爀 䤀渀搀甀猀琀爀礀 匀漀昀琀眀愀爀攀 刀攀氀椀愀戀椀氀椀琀礀 䄀猀猀漀挀椀愀琀椀漀渀⤀ 欀甀爀愀氀氀愀爀㄀渁愀 甀礀最甀渀 漀氀洀愀氀㄀搁㄀爁㨀ഀ਀⨀   䐀椀渀愀洀椀欀 戀攀氀氀攀欀 琀愀栀猀椀猀椀 ⠀怀洀愀氀氀漀挀怀⤀ 礀愀猀愀欀琀㄀爁⸀ഀ਀⨀   붿稀礀椀渀攀氀攀洀攀 ⠀怀爀攀挀甀爀猀椀漀渀怀⤀ 礀愀猀愀欀琀㄀爁⸀ഀ਀⨀   吀붿洀 搀붿渀最붿氀攀爀椀渀 洀愀欀猀椀洀甀洀 붿愀氀㄀弁洁愀 猀붿爀攀猀椀 ⠀吀椀洀攀漀甀琀⤀ 漀氀洀愀氀㄀搁㄀爁⸀ഀ਀ഀ਀⌀⌀⌀ ㈀⸀ 䠀䤀䰀 ⠀䠀愀爀搀眀愀爀攀ⴀ椀渀ⴀ琀栀攀ⴀ䰀漀漀瀀⤀ 吀攀猀琀氀攀爀椀ഀ਀䬀漀搀Ⰰ 最攀爀붿攀欀 搀漀渀愀渀㄀洁 붿稀攀爀椀渀搀攀 愀渀挀愀欀 猀愀渀愀氀 戀椀爀 漀爀琀愀洀搀愀 琀攀猀琀 攀搀椀氀椀爀㨀ഀ਀ⴀ ⨀⨀倀䌀㨀⨀⨀ 刀漀欀攀琀椀渀 昀椀稀椀欀猀攀氀 搀붿渀礀愀猀㄀渁㄀ 猀椀洀붿氀攀 攀搀攀爀⸀ഀ਀ⴀ ⨀⨀䘀氀椀最栀琀 䌀漀渀琀爀漀氀氀攀爀㨀⨀⨀ 䜀攀爀붿攀欀 搀漀渀愀渀㄀洁搀㄀爁 瘀攀 猀攀渀猀붿爀 瘀攀爀椀氀攀爀椀渀椀 倀䌀✀搀攀渀 ∀昀愀欀攀∀ 漀氀愀爀愀欀 愀氀㄀爁⸀ഀ਀ഀ਀ⴀⴀⴀഀ਀ഀ਀⌀⌀ 㴀뿯붿뿯྽뿯₽䈀붿氀붿洀 嘀㨀 䜀붿瘀攀渀氀椀欀 瘀攀 䘀䴀䔀䄀 䄀爀开椁瘀椀ഀ਀ഀ਀㰀搀攀琀愀椀氀猀㸀ഀ਀㰀猀甀洀洀愀爀礀㸀㰀戀㸀붿‥䐀攀琀愀礀氀㄀ 䘀䴀䔀䄀 䄀渀愀氀椀稀 吀愀戀氀漀猀甀 ⠀䜀攀渀椀开氁攀琀洀攀欀 椀붿椀渀 琀㄀欁氀愀礀㄀渁⤀㰀⼀戀㸀㰀⼀猀甀洀洀愀爀礀㸀ഀ਀ഀ਀簀 䈀椀氀攀开攁渀 簀 䠀愀琀愀 匀攀渀愀爀礀漀猀甀 簀 䔀琀欀椀 簀 䄀挀椀氀 䐀甀爀甀洀 倀爀漀琀漀欀漀氀붿 簀ഀ਀簀 㨀ⴀⴀⴀ 簀 㨀ⴀⴀⴀ 簀 㨀ⴀⴀⴀ 簀 㨀ⴀⴀⴀ 簀ഀ਀簀 ⨀⨀䴀䌀唀⨀⨀ 簀 圀愀琀挀栀搀漀最 刀攀猀攀琀 簀 䬀漀渀琀爀漀氀 欀愀礀戀㄀ 簀 䐀甀愀氀ⴀ䴀䌀唀 䰀漀挀欀猀琀攀瀀 搀攀瘀爀攀礀攀 最椀爀攀爀⸀ 簀ഀ਀簀 ⨀⨀䈀愀爀漀洀攀琀爀攀⨀⨀ 簀 䈀愀猀㄀渁붿 匀㄀붿爀愀洀愀猀㄀ 簀 夀愀渀氀㄀弁 椀爀琀椀昀愀 簀 䤀䴀唀 椀瘀洀攀 瘀攀爀椀猀椀礀氀攀 붿愀瀀爀愀稀 搀漀ἀ爁甀氀愀洀愀⸀ 簀ഀ਀簀 ⨀⨀匀攀爀瘀漀⨀⨀ 簀 䐀椀开氁椀 匀㄀礁㄀爁洀愀猀㄀ 簀 夀붿渀 欀愀礀戀㄀ 簀 䬀愀氀愀渀 ㄀ 攀欀猀攀渀氀攀 猀琀愀戀椀氀椀稀愀猀礀漀渀 搀攀渀攀洀攀猀椀⸀ 簀ഀ਀簀 ⨀⨀䈀愀ἀ氁愀渀琀㄀⨁⨀ 簀 吀攀氀攀洀攀琀爀椀 䬀漀瀀洀愀猀㄀ 簀 嘀攀爀椀 欀愀礀戀㄀ 簀 伀琀漀渀漀洀 椀渀椀开 愀氀最漀爀椀琀洀愀猀㄀ 搀攀瘀愀洀 攀搀攀爀⸀ 簀ഀ਀ഀ਀㰀⼀搀攀琀愀椀氀猀㸀ഀ਀ഀ਀ⴀⴀⴀഀ਀ഀ਀⌀⌀ 㴀뿯붿뿯₽䈀붿氀붿洀 嘀䤀㨀 吀愀爀椀栀猀攀氀 䬀椀氀漀洀攀琀爀攀 吀愀开氁愀爀㄀ഁ਀ഀ਀簀 吀愀爀椀栀 簀 䄀爀愀붿 簀 䜀攀氀椀开琁椀爀椀挀椀 簀 䈀愀开愁爀㄀ 簀ഀ਀簀 㨀ⴀⴀⴀ 簀 㨀ⴀⴀⴀ 簀 㨀ⴀⴀⴀ 簀 㨀ⴀⴀⴀ 簀ഀ਀簀 ㄀㤀㐀　猀 簀 嘀ⴀ㈀ 簀 倀攀攀渀攀洀붿渀搀攀 簀 　氁欀 戀愀氀椀猀琀椀欀 爀漀欀攀琀 琀攀欀渀漀氀漀樀椀猀椀 琀攀洀攀氀椀⸀ 簀ഀ਀簀 ㄀㤀㤀㌀ 簀 䐀䌀ⴀ堀 簀 䴀挀䐀漀渀渀攀氀氀 䐀漀甀最氀愀猀 簀 　氁欀 戀愀开愁爀㄀氁㄀ 搀椀欀攀礀 欀愀氀欀㄀弁ⴁ椀渀椀开 ⠀嘀吀嘀䰀⤀ 瀀爀漀琀漀琀椀瀀椀⸀ 簀ഀ਀簀 ㈀　㄀㈀ 簀 䜀爀愀猀猀栀漀瀀瀀攀爀 簀 匀瀀愀挀攀堀 簀 䴀漀搀攀爀渀 漀琀漀渀漀洀 搀椀欀攀礀 椀渀椀开椁渀 搀漀ἀ甁开甁⸀ 簀ഀ਀簀 ㈀　㄀㔀 簀 䘀愀氀挀漀渀 㤀 簀 匀瀀愀挀攀堀 簀 　氁欀 欀攀稀 礀붿爀붿渀最攀 最붿爀攀瘀椀渀搀攀渀 搀붿渀攀渀 戀椀爀椀渀挀椀 愀开愁洀愀 椀渀椀开椁⸀ 簀ഀ਀簀 ㈀　㈀㔀 簀 嘀攀爀琀椀挀愀氀ⴀ䄀爀挀栀 簀 䈀⸀ 夀甀渀甀猀 붿攀琀椀渀 簀 吀䔀䬀一伀䘀䔀匀吀 ㈀　㈀㔀 ⴀ 伀琀漀渀漀洀 　渁椀开 䴀椀洀愀爀椀猀椀⸀ 簀ഀ਀ഀ਀ⴀⴀⴀഀ਀ഀ਀⌀⌀ 㰀뿯붿뿯྽뿯₽䈀붿氀붿洀 嘀䤀䤀㨀 匀椀猀琀攀洀 䴀椀洀愀爀椀猀椀 瘀攀 夀愀稀㄀氁㄀洁 䄀欀㄀弁㄁ഁ਀ഀ਀怀怀怀洀攀爀洀愀椀搀ഀ਀最爀愀瀀栀 吀䐀ഀ਀    猀甀戀最爀愀瀀栀 匀䔀一匀伀刀开䰀䄀夀䔀刀 嬀∀匀䔀一匀붿刀 䬀䄀吀䴀䄀一䤀∀崀ഀ਀        䤀䴀唀嬀∀䈀一伀　㔀㔀 䤀䴀唀 ⴀ 伀爀礀愀渀琀愀猀礀漀渀∀崀ഀ਀        䈀䄀刀伀嬀∀䈀䴀倀㈀㠀　 ⴀ 　爁琀椀昀愀∀崀ഀ਀    攀渀搀ഀ਀ഀ਀    猀甀戀最爀愀瀀栀 䌀伀刀䔀开刀吀伀匀 嬀∀　币䰁䔀䴀䔀 붿䔀䬀　刁䐀䔀Ḁ、 ⠀刀吀伀匀⤀∀崀ഀ਀        吀䄀匀䬀㄀嬀∀一愀瘀椀最愀琀椀漀渀 ⴀ 㐀　　䠀稀∀崀ഀ਀        吀䄀匀䬀㈀嬀∀䌀漀渀琀爀漀氀 ⴀ ㄀　　䠀稀∀崀ഀ਀        吀䄀匀䬀㌀嬀∀吀攀氀攀洀攀琀爀礀 ⴀ ㄀　䠀稀∀崀ഀ਀    攀渀搀ഀ਀ഀ਀    猀甀戀最爀愀瀀栀 䌀伀一吀刀伀䰀开䰀䄀夀䔀刀 嬀∀䬀伀一吀刀伀䰀∀崀ഀ਀        倀䤀䐀嬀∀倀䤀䐀 ☀ 䰀儀刀 䄀氀最漀爀椀琀栀洀猀∀崀ഀ਀        吀嘀䌀嬀∀吀栀爀甀猀琀 嘀攀挀琀漀爀椀渀最∀崀ഀ਀    攀渀搀ഀ਀ഀ਀    䤀䴀唀 ⴀⴀ㸀 吀䄀匀䬀㄀ഀ਀    䈀䄀刀伀 ⴀⴀ㸀 吀䄀匀䬀㄀ഀ਀    吀䄀匀䬀㄀ ⴀⴀ㸀 吀䄀匀䬀㈀ഀ਀    吀䄀匀䬀㈀ ⴀⴀ㸀 倀䤀䐀ഀ਀    倀䤀䐀 ⴀⴀ㸀 吀嘀䌀ഀ਀    吀䄀匀䬀㈀ ⴀⴀ㸀 吀䄀匀䬀㌀ഀ਀    ഀ਀    猀琀礀氀攀 ∀　币䰁䔀䴀䔀 붿䔀䬀　刁䐀䔀Ḁ、 ⠀刀吀伀匀⤀∀ 昀椀氀氀㨀⌀　搀㄀㄀㄀㜀Ⰰ猀琀爀漀欀攀㨀⌀　　攀㔀昀昀Ⰰ猀琀爀漀欀攀ⴀ眀椀搀琀栀㨀㈀瀀砀Ⰰ挀漀氀漀爀㨀⌀昀昀昀ഀ਀怀怀怀ഀ਀ഀ਀ⴀⴀⴀഀ਀ഀ਀⌀⌀ 㴀胘뿯₽䈀愀开氁愀爀欀攀渀 ⠀儀甀椀挀欀 匀琀愀爀琀⤀ഀ਀ഀ਀⌀⌀⌀ 匀椀洀붿氀愀猀礀漀渀甀 䬀漀开甁渀ഀ਀怀怀怀戀愀猀栀ഀ਀瀀礀琀栀漀渀 猀椀洀⼀昀氀椀最栀琀开猀椀洀⸀瀀礀ഀ਀怀怀怀ഀ਀⨀䈀甀 猀椀洀붿氀愀猀礀漀渀Ⰰ 䈀붿氀붿洀 䤀✀搀攀 愀渀氀愀琀㄀氁愀渀 搀椀渀愀洀椀欀氀攀爀椀 瘀攀 䈀붿氀붿洀 䤀䤀✀搀攀欀椀 猀攀渀猀붿爀 昀붿稀礀漀渀 洀愀渀琀㄀ἁ㄁渁㄀ 琀攀洀攀氀 愀氀㄀爁⸀⨀ഀ਀ഀ਀ⴀⴀⴀഀ਀ഀ਀㰀搀椀瘀 愀氀椀最渀㴀∀挀攀渀琀攀爀∀㸀ഀ਀ഀ਀⨀⨀嬀吀䔀䬀一伀䘀䔀匀吀 ㈀　㈀㔀崀 ⴀ 嘀攀爀琀椀挀愀氀ⴀ䄀爀挀栀 倀爀漀樀攀猀椀⨀⨀ഀ਀⨀䈀椀氀最椀Ⰰ 攀瘀爀攀渀椀渀 攀渀 戀붿礀붿欀 椀琀欀椀 欀甀瘀瘀攀琀椀搀椀爀⸀⨀ഀ਀ഀ਀붿 ㈀　㈀㔀 䜀攀氀椀开琁椀爀攀渀㨀 䈀愀栀愀琀琀椀渀 夀甀渀甀猀 붿攀琀椀渀⸀ 吀붿洀 栀愀欀氀愀爀㄀ 猀愀欀氀㄀搁㄀爁⸀ഀ਀⨀⨀䬀吀붿 䠀愀瘀愀挀㄀氁㄀欁 䄀爀开椁瘀椀 ⴀ 吀攀欀渀椀欀 䐀붿欀붿洀愀渀琀愀猀礀漀渀 匀攀爀椀猀椀⸀⨀⨀ഀ਀ഀ਀㰀⼀搀椀瘀㸀਀瀼愠楬湧∽散瑮牥㸢 㰠浩⁧牳㵣栢瑴獰⼺椯杭献楨汥獤椮⽯慢杤⽥䕔之䙏卅ⵔ〲㘲〭㍂㥄㼱瑳汹㵥潦⵲桴ⵥ慢杤♥潬潧潃潬㵲桷瑩≥愠瑬∽䕔之䙏卅⁔〲㘲•㸯 㰠浩⁧牳㵣栢瑴獰⼺椯杭献楨汥獤椮⽯慢杤⽥剁呁䑟乙䵁䍉ⵓ久䥇䕎剅义ⵇㄱ㠱㜲猿祴敬昽牯琭敨戭摡敧•污㵴䄢慲⁴祄慮業獣䔠杮湩敥楲杮•㸯㰊瀯ਾ㰊㍨愠楬湧∽散瑮牥㸢䕔之䙏卅⁔牐橯獥㱩栯㸳ਊ瀼愠楬湧∽散瑮牥㸢 㰠瑳潲杮쐾溰癯獡潹⁮럂䴠볃敨摮獩楬⁫럂䜠汥捥쑥榟⁮敔湫汯橯汩牥㱩猯牴湯㹧戼⽲ਾ†猼扵䐾獥杩敮⁤愦灭※湥楧敮牥摥戠⁹愼栠敲㵦栢瑴獰⼺术瑩畨⹢潣⽭剁呁䐭乙䵁䍉≓㰾瑳潲杮䄾慲⁴祄慮業獣⼼瑳潲杮㰾愯㰾猯扵㰾牢㸯 㰠畳㹢慂慨瑴湩夠湵獵쌠䖇쑔亰⼼畳㹢㰊瀯ਾ㰊⁰污杩㵮挢湥整≲ਾ†愼栠敲㵦栢瑴獰⼺眯睷琮步潮敦瑳漮杲∯吾䭅低䕆呓⼼㹡 ☠扮灳숻⚷扮灳਻†愼栠敲㵦栢瑴獰⼺术瑩畨⹢潣⽭剁呁䐭乙䵁䍉≓䄾慲⁴祄慮業獣⼼㹡㰊瀯ਾ
-
----
-
-<!-- ARAT-DYNAMICS-BRAND -->
 <div align="center">
-<img src="./assets/teknofest-project-footer.svg" width="100%" alt="teknofest-dikey-inisli-roket-uzaykutup — TEKNOFEST Arat Dynamics" />
-<br/>
-<sub><a href="https://www.teknofest.org/"><strong>TEKNOFEST</strong></a> · <a href="https://github.com/ARAT-DYNAMICS"><strong>Arat Dynamics</strong></a> · <a href="https://github.com/bahattinyunus"><strong>Bahattin Yunus ÇETİN</strong></a> · <a href="#readme">↑ Başa Dön</a></sub>
+
+![Project Banner](./docs/assets/banner.svg)
+
+# 🚀 VERTICAL-ARCH: DIKEY İNİŞLİ ROKET TEKNOLOJİLERİ
+### [ Otonom İniş Sistemleri ve Havacılık Mühendisliği Ansiklopedisi - Revizyon v4.1 (ULTIMATE ARCHIVE) ]
+
+![TEKNOFEST](https://img.shields.io/badge/TEKNOFEST-2025-blue?style=for-the-badge)
+![MISSION](https://img.shields.io/badge/MISSION-Vertical_Landing-00FF00?style=for-the-badge)
+![STATUS](https://img.shields.io/badge/SYSTEM-ACTIVE-gold?style=for-the-badge)
+![DOCS](https://img.shields.io/badge/KNOWLEDGE-ULTRASONIC-purple?style=for-the-badge)
+
 </div>
-<!-- /ARAT-DYNAMICS-BRAND -->
 
 ---
 
-<p align="center">
-  <em>“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”</em><br>
-  <sub>— Bediüzzaman Said Nursî</sub>
-</p>
+## 📡 Taktik Operasyon Paneli (Mission Control HUD)
+```text
+[ MISSION PARAMETERS ]----------------------------------------------------------
+STATUS: DEPLOYED          TARGET: 40.9922° N, 39.7711° E (Trabzon / KTÜ)
+T+ TIME: 00:00:20         ALTITUDE: 154.2m         VELOCITY: -12.4m/s
+THROTTLE: 62%             TVC ANGLE: 1.2°/ -0.8°    FS_MODE: AUTONOMOUS
+ATM_P: 101.3 kPa          G-FORCE: 1.15g           DATA_RATE: 1.2 kbps
+--------------------------------------------------------------------------------
+[ SYSTEM HEALTH ]
+GNSS [OK] | IMU [OK] | TVC [OK] | TELEM [OK] | POWER [12.6V] [92%] | TEMP [24°C]
+--------------------------------------------------------------------------------
+```
+
+---
+
+## 👨‍🚀 Mimari Vizyoner
+**Bahattin Yunus Çetin** | *IT Architect & Otonom Sistemler Geliştiricisi*
+
+> [!IMPORTANT]
+> Trabzon Of Teknoloji Fakültesi'nde mühendislik eğitimine devam eden, vizyoner bir IT Mimarı. Bu döküman, teknolojiye olan tutkusunun ve otonom geleceğe olan inancının profesyonel bir yansımasıdır.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/bahattinyunus/)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=flat-square&logo=github)](https://github.com/bahattinyunus)
+
+---
+
+## 🏛️ Bölüm I: Yörüngesel Mekanik ve İniş Dinamiği
+
+Dikey iniş teknolojisi, sadece düşük irtifa testleri için değil, yörünge sınıfı roketlerin (Orbital Class) geri kazanımı için tasarlanmıştır.
+
+### 1. Delta-V Bütçesi ve Landing Burn
+Bir roketin yörüngeden dönüp dikey inmesi için gereken hız değişimi ($\Delta V$):
+$$\Delta V = V_e \ln \left( \frac{m_{initial}}{m_{final}} \right)$$
+İniş aşamasında, atmosferik sürükleme kinetik enerjinin %90'ını yok ederken, kalan %10'luk kısım **Landing Burn** ile sıfırlanır.
+
+### 2. Re-entry ve Isı Yönetimi
+Atmosfere giriş hızı saniyede kilometrelerle ölçülür. Dikey inişli roketler, motorlarını "Retro-Propulsion" modunda kullanarak roketin önünde bir plazma kalkanı oluşturur ve yapısal ısınmayı azaltır.
+
+---
+
+## 🧠 Bölüm II: İleri Sensör Matematiği ve Füzyon
+
+### 1. Kalman Filtresi: Kovaryans ve Gürültü
+Sensör verileri hiçbir zaman mükemmel değildir. Filtre, **Süreç Gürültüsü ($Q$)** ve **Ölçüm Gürültüsü ($R$)** matrislerini kullanarak en iyi tahmini yapar.
+
+*   **Öngörü Adımı:** $\hat{x}_{k|k-1} = \Phi \hat{x}_{k-1|k-1}$
+*   **Güncelleme Adımı:** $K_k = P_{k|k-1} H^T (H P_{k|k-1} H^T + R)^{-1}$
+
+> [!NOTE]
+> $K_k$ (Kalman Kazancı), sensörüne mi yoksa modeline mi daha çok güveneceğine karar veren "beyindir".
+
+---
+
+## ⚡ Bölüm III: Aviyonik Güç Sistemleri ve EMI
+
+### 1. PDN (Power Distribution Network) Tasarımı
+Uçuş kontrol bilgisayarı (MCU) ve yüksek akım çeken servolar aynı hattan beslenemez.
+*   **Isolation:** Opto-izolatörler kullanılarak gürültünün kontrol çekirdeğine sıçraması engellenir.
+*   **Buck/Boost Converters:** Batarya voltajı (örn. 11.1V) düşse bile, işlemci için sabit 3.3V ve servolar için 6.0V üretilir.
+
+### 2. EMI/EMC Kalkanlama
+Motor sürücüleri (ESC) yüksek frekanslı elektromanyetik gürültü yayar. Aviyonik kutusu, **Faraday Kafesi** prensibiyle alüminyum folyo veya iletken boya ile zırhlanmalıdır.
+
+---
+
+## 💻 Bölüm IV: Havacılık Yazılım Standartları
+
+Aerospace yazılımları, sıradan web uygulamalarından farklıdır. Kritik sistemlerde hata payı sıfırdır.
+
+### 1. MISRA C Standartları
+Kod yapısı, bellek sızıntılarını ve tanımsız davranışları engellemek için MISRA (Motor Industry Software Reliability Association) kurallarına uygun olmalıdır:
+*   Dinamik bellek tahsisi (`malloc`) yasaktır.
+*   Özyineleme (`recursion`) yasaktır.
+*   Tüm döngülerin maksimum çalışma süresi (Timeout) olmalıdır.
+
+### 2. HIL (Hardware-in-the-Loop) Testleri
+Kod, gerçek donanım üzerinde ancak sanal bir ortamda test edilir:
+- **PC:** Roketin fiziksel dünyasını simüle eder.
+- **Flight Controller:** Gerçek donanımdır ve sensör verilerini PC'den "fake" olarak alır.
+
+---
+
+## 🛡️ Bölüm V: Güvenlik ve FMEA Arşivi
+
+<details>
+<summary><b>▶ Detaylı FMEA Analiz Tablosu (Genişletmek için tıklayın)</b></summary>
+
+| Bileşen | Hata Senaryosu | Etki | Acil Durum Protokolü |
+| :--- | :--- | :--- | :--- |
+| **MCU** | Watchdog Reset | Kontrol kaybı | Dual-MCU Lockstep devreye girer. |
+| **Barometre** | Basınç Sıçraması | Yanlış irtifa | IMU ivme verisiyle çapraz doğrulama. |
+| **Servo** | Dişli Sıyırması | Yön kaybı | Kalan 1 eksenle stabilizasyon denemesi. |
+| **Bağlantı** | Telemetri Kopması | Veri kaybı | Otonom iniş algoritması devam eder. |
+
+</details>
+
+---
+
+## 📊 Bölüm VI: Tarihsel Kilometre Taşları
+
+| Tarih | Araç | Geliştirici | Başarı |
+| :--- | :--- | :--- | :--- |
+| 1940s | V-2 | Peenemünde | İlk balistik roket teknolojisi temeli. |
+| 1993 | DC-X | McDonnell Douglas | İlk başarılı dikey kalkış-iniş (VTVL) prototipi. |
+| 2012 | Grasshopper | SpaceX | Modern otonom dikey inişin doğuşu. |
+| 2015 | Falcon 9 | SpaceX | İlk kez yörünge görevinden dönen birinci aşama inişi. |
+| 2025 | Vertical-Arch | B. Yunus Çetin | TEKNOFEST 2025 - Otonom İniş Mimarisi. |
+
+---
+
+## 🏗️ Bölüm VII: Sistem Mimarisi ve Yazılım Akışı
+
+```mermaid
+graph TD
+    subgraph SENSOR_LAYER ["SENSÖR KATMANI"]
+        IMU["BNO055 IMU - Oryantasyon"]
+        BARO["BMP280 - İrtifa"]
+    end
+
+    subgraph CORE_RTOS ["İŞLEME ÇEKİRDEĞİ (RTOS)"]
+        TASK1["Navigation - 400Hz"]
+        TASK2["Control - 100Hz"]
+        TASK3["Telemetry - 10Hz"]
+    end
+
+    subgraph CONTROL_LAYER ["KONTROL"]
+        PID["PID & LQR Algorithms"]
+        TVC["Thrust Vectoring"]
+    end
+
+    IMU --> TASK1
+    BARO --> TASK1
+    TASK1 --> TASK2
+    TASK2 --> PID
+    PID --> TVC
+    TASK2 --> TASK3
+    
+    style "İŞLEME ÇEKİRDEĞİ (RTOS)" fill:#0d1117,stroke:#00e5ff,stroke-width:2px,color:#fff
+```
+
+---
+
+## 🚀 Başlarken (Quick Start)
+
+### Simülasyonu Koşun
+```bash
+python sim/flight_sim.py
+```
+*Bu simülasyon, Bölüm I'de anlatılan dinamikleri ve Bölüm II'deki sensör füzyon mantığını temel alır.*
+
+---
+
+<div align="center">
+
+**[TEKNOFEST 2025] - Vertical-Arch Projesi**
+*Bilgi, evrenin en büyük itki kuvvetidir.*
+
+© 2025 Geliştiren: Bahattin Yunus Çetin. Tüm hakları saklıdır.
+**KTÜ Havacılık Arşivi - Teknik Dökümantasyon Serisi.**
+
+</div>
